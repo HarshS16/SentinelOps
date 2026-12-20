@@ -1,0 +1,993 @@
+{
+  "metrics": {
+    "total": 60,
+    "classified": 56,
+    "unclassified": 4,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "unclassified_correctly_uncertain": 1.0,
+    "mean_top1_confidence": 0.7875,
+    "remediation_generated_rate": 1.0,
+    "needs_more_evidence_rate": 0.0667,
+    "by_kind": {
+      "keyword_fallback": {
+        "count": 8,
+        "top1_accuracy": 1.0
+      },
+      "canonical": {
+        "count": 32,
+        "top1_accuracy": 1.0
+      },
+      "alias": {
+        "count": 16,
+        "top1_accuracy": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "eval-slow_db_query-000",
+      "kind": "canonical",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-001",
+      "kind": "canonical",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-002",
+      "kind": "canonical",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-003",
+      "kind": "canonical",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-004",
+      "kind": "canonical",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-005",
+      "kind": "canonical",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-006",
+      "kind": "canonical",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-007",
+      "kind": "canonical",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-008",
+      "kind": "canonical",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-009",
+      "kind": "canonical",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-010",
+      "kind": "canonical",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-011",
+      "kind": "canonical",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-012",
+      "kind": "canonical",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-013",
+      "kind": "canonical",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-014",
+      "kind": "canonical",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-015",
+      "kind": "canonical",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-016",
+      "kind": "canonical",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-017",
+      "kind": "canonical",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-018",
+      "kind": "canonical",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-019",
+      "kind": "canonical",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-020",
+      "kind": "canonical",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-021",
+      "kind": "canonical",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-022",
+      "kind": "canonical",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-023",
+      "kind": "canonical",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-024",
+      "kind": "canonical",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-025",
+      "kind": "canonical",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-026",
+      "kind": "canonical",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-027",
+      "kind": "canonical",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-028",
+      "kind": "canonical",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-029",
+      "kind": "canonical",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-030",
+      "kind": "canonical",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-031",
+      "kind": "canonical",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-032",
+      "kind": "alias",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-033",
+      "kind": "alias",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-slow_db_query-034",
+      "kind": "keyword_fallback",
+      "expected": "slow_db_query",
+      "top1_cause": "slow_db_query",
+      "top3_causes": [
+        "slow_db_query"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "A slow query on the orders table is inflating API latency (p99 ~5s).",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Optimize the slow orders query",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-035",
+      "kind": "alias",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-036",
+      "kind": "alias",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-db_connection_exhaustion-037",
+      "kind": "keyword_fallback",
+      "expected": "db_connection_exhaustion",
+      "top1_cause": "db_connection_exhaustion",
+      "top3_causes": [
+        "db_connection_exhaustion"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Database connection pool exhaustion is rejecting new connections, causing cascading request failures.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Relieve database connection pressure",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-038",
+      "kind": "alias",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-039",
+      "kind": "alias",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-payment_timeout-040",
+      "kind": "keyword_fallback",
+      "expected": "payment_timeout",
+      "top1_cause": "payment_timeout",
+      "top3_causes": [
+        "payment_timeout"
+      ],
+      "top1_confidence": 0.9,
+      "diagnosis": "Payment service upstream calls time out, failing checkout requests.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore payment upstream connectivity",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-041",
+      "kind": "alias",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-042",
+      "kind": "alias",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-redis_unavailable-043",
+      "kind": "keyword_fallback",
+      "expected": "redis_unavailable",
+      "top1_cause": "redis_unavailable",
+      "top3_causes": [
+        "redis_unavailable"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Redis cache is unreachable; requests fall back to slow paths, degrading latency.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore Redis availability",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-044",
+      "kind": "alias",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-045",
+      "kind": "alias",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-high_cpu-046",
+      "kind": "keyword_fallback",
+      "expected": "cpu_saturation",
+      "top1_cause": "cpu_saturation",
+      "top3_causes": [
+        "cpu_saturation"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "CPU saturation on the affected service is degrading response times.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Scale out / reduce CPU load",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-047",
+      "kind": "alias",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-048",
+      "kind": "alias",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-memory_growth-049",
+      "kind": "keyword_fallback",
+      "expected": "memory_leak",
+      "top1_cause": "memory_leak",
+      "top3_causes": [
+        "memory_leak"
+      ],
+      "top1_confidence": 0.8,
+      "diagnosis": "Memory growth/leak in the affected service is causing GC pressure and slow responses.",
+      "needs_more_evidence": false,
+      "evidence_count": 3,
+      "remediation_title": "Restart and patch memory leak",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-050",
+      "kind": "alias",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-051",
+      "kind": "alias",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-deploy_regression-052",
+      "kind": "keyword_fallback",
+      "expected": "deploy_regression",
+      "top1_cause": "deploy_regression",
+      "top3_causes": [
+        "deploy_regression"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "A recent deployment introduced a code regression causing the new errors.",
+      "needs_more_evidence": false,
+      "evidence_count": 6,
+      "remediation_title": "Roll back the suspect deployment",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-053",
+      "kind": "alias",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-054",
+      "kind": "alias",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-inventory_failure-055",
+      "kind": "keyword_fallback",
+      "expected": "inventory_failure",
+      "top1_cause": "inventory_failure",
+      "top3_causes": [
+        "inventory_failure"
+      ],
+      "top1_confidence": 0.65,
+      "diagnosis": "Inventory service failures are blocking order placement.",
+      "needs_more_evidence": false,
+      "evidence_count": 5,
+      "remediation_title": "Restore inventory service",
+      "correct": true,
+      "top1_hit": true
+    },
+    {
+      "id": "eval-unknown-056",
+      "kind": "unclassified",
+      "expected": null,
+      "top1_cause": "unknown_application_error",
+      "top3_causes": [
+        "unknown_application_error",
+        "infrastructure_degradation"
+      ],
+      "top1_confidence": 0.3,
+      "diagnosis": "Possible application-level defect in the affected service (unclassified).",
+      "needs_more_evidence": true,
+      "evidence_count": 1,
+      "remediation_title": "Manual investigation required",
+      "correct": true,
+      "top1_hit": null
+    },
+    {
+      "id": "eval-unknown-057",
+      "kind": "unclassified",
+      "expected": null,
+      "top1_cause": "unknown_application_error",
+      "top3_causes": [
+        "unknown_application_error",
+        "infrastructure_degradation"
+      ],
+      "top1_confidence": 0.3,
+      "diagnosis": "Possible application-level defect in the affected service (unclassified).",
+      "needs_more_evidence": true,
+      "evidence_count": 1,
+      "remediation_title": "Manual investigation required",
+      "correct": true,
+      "top1_hit": null
+    },
+    {
+      "id": "eval-unknown-058",
+      "kind": "unclassified",
+      "expected": null,
+      "top1_cause": "unknown_application_error",
+      "top3_causes": [
+        "unknown_application_error",
+        "infrastructure_degradation"
+      ],
+      "top1_confidence": 0.3,
+      "diagnosis": "Possible application-level defect in the affected service (unclassified).",
+      "needs_more_evidence": true,
+      "evidence_count": 1,
+      "remediation_title": "Manual investigation required",
+      "correct": true,
+      "top1_hit": null
+    },
+    {
+      "id": "eval-unknown-059",
+      "kind": "unclassified",
+      "expected": null,
+      "top1_cause": "unknown_application_error",
+      "top3_causes": [
+        "unknown_application_error",
+        "infrastructure_degradation"
+      ],
+      "top1_confidence": 0.3,
+      "diagnosis": "Possible application-level defect in the affected service (unclassified).",
+      "needs_more_evidence": true,
+      "evidence_count": 1,
+      "remediation_title": "Manual investigation required",
+      "correct": true,
+      "top1_hit": null
+    }
+  ]
+}

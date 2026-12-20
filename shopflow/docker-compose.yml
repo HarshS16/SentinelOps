@@ -1,0 +1,57 @@
+# ShopFlow microservices environment (SRD Phase 2).
+# Run from repo root:  docker compose -f shopflow/docker-compose.yml up --build
+# Services also run locally:  cd shopflow && PYTHONPATH=. uvicorn services.order.main:app --port 8002
+
+services:
+  api-gateway:
+    build:
+      context: ..
+      dockerfile: shopflow/Dockerfile
+    command: uvicorn services.gateway.main:app --host 0.0.0.0 --port 8001
+    ports: ["8001:8001"]
+    environment:
+      ORDER_SERVICE_URL: http://order-service:8002
+    depends_on: [order-service]
+
+  order-service:
+    build:
+      context: ..
+      dockerfile: shopflow/Dockerfile
+    command: uvicorn services.order.main:app --host 0.0.0.0 --port 8002
+    ports: ["8002:8002"]
+    environment:
+      INVENTORY_SERVICE_URL: http://inventory-service:8004
+      PAYMENT_SERVICE_URL: http://payment-service:8003
+    depends_on: [inventory-service, payment-service]
+
+  payment-service:
+    build:
+      context: ..
+      dockerfile: shopflow/Dockerfile
+    command: uvicorn services.payment.main:app --host 0.0.0.0 --port 8003
+    ports: ["8003:8003"]
+
+  inventory-service:
+    build:
+      context: ..
+      dockerfile: shopflow/Dockerfile
+    command: uvicorn services.inventory.main:app --host 0.0.0.0 --port 8004
+    ports: ["8004:8004"]
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    ports: ["9090:9090"]
+    volumes:
+      - ./observability/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=6h
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports: ["3000:3000"]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: sentinel
+    volumes:
+      - ./observability/grafana-datasource.yml:/etc/grafana/provisioning/datasources/prometheus.yml:ro
+    depends_on: [prometheus]

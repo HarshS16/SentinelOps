@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: shopflow
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - api-gateway:8001
+          - order-service:8002
+          - payment-service:8003
+          - inventory-service:8004
+        labels:
+          app: shopflow
